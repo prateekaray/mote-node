@@ -1,0 +1,5 @@
+/target/
+*.key
+*.bin
+.mote-data/
+.DS_Store
